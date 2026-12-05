@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy statement: TritonAI Harness Chat</title>
+<meta name="description" content="How the TritonAI Harness Chat iPhone app handles your requests, what it stores on your phone, and which permissions it uses.">
+<meta property="og:title" content="Privacy statement: TritonAI Harness Chat">
+<meta property="og:description" content="How the TritonAI Harness Chat iPhone app handles your requests, what it stores on your phone, and which permissions it uses.">
+<meta property="og:image" content="assets/icon-512.png">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="canonical" href="https://tritonai.ucsd.edu/harness-chat/privacy.html">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="assets/icon-512.png" alt="" width="32" height="32"><span>TritonAI Harness Chat</span></a>
+    <nav aria-label="Pages">
+      <a href="./">Overview</a>
+      <a href="support.html">Setup and support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero page" id="top">
+  <div class="wrap page-grid">
+    <div>
+      <p class="eyebrow">Privacy statement</p>
+      <h1>Privacy in TritonAI Harness Chat.</h1>
+      <p class="lede">TritonAI Harness Chat connects your iPhone to TritonAI Harness running on your own Mac or PC. What you type, dictate, or attach goes from your phone to that computer, and the answers come back the same way.</p>
+      <p class="fine">This statement covers the iPhone app. The <a href="https://tritonai.ucsd.edu/developer-apis/harness-privacy.html">TritonAI Harness Privacy Statement</a> describes what your computer does with a request. Last reviewed December 5, 2026, for version 1.4.</p>
+    </div>
+    <aside class="note" aria-label="Summary">
+      <strong>No analytics, advertising, or tracking</strong>
+      <p>The only thing the app sends anywhere other than your own computer is a push token, and only if you allow notifications. Notification titles are encrypted so only your phone can read them.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band" id="information">
+  <div class="wrap">
+    <p class="kicker">Your information</p>
+    <h2>Where your requests go.</h2>
+    <div class="cards">
+      <article><h3>Between your phone and your computer</h3><p>Requests, attached photos, and answers travel between your phone and the computer you connected, over the network the two share. The app does not send them anywhere else.</p></article>
+      <article><h3>Stored on your phone</h3><p>The app keeps a copy of the chats you start on the phone, any messages waiting to send, and a connection key for your computer. The key is held in the iPhone keychain. For a chat from your computer it keeps only the title and the project name. What is in that chat is loaded from your computer while you have it open.</p></article>
+      <article><h3>Removing it</h3><p>Choosing Disconnect in the app's Settings, or deleting the app, removes the conversation and the connection key from your phone. Records on your computer are managed in TritonAI Harness.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band tint-blue" id="notifications">
+  <div class="wrap narrow prose">
+    <p class="kicker">Notifications</p>
+    <h2>What notifications share.</h2>
+    <p>If you allow notifications, the app sends a push token to a small relay service run for this app. A push token is a random code Apple gives the app on your phone so notifications can reach it. It is not your phone number.</p>
+    <p>The relay stores the token next to a scrambled ID for your computer and uses it only to tell Apple to show a notification. A notification says that a request finished, needs your approval, or has an update.</p>
+    <p>Your computer can add a short title for the request, such as "Agenda for Monday's staff meeting". The title is encrypted on your computer with a key that only your computer and your phone hold, so the relay and Apple cannot read it. Your phone decrypts it and shows it in the notification. Two identifiers are encrypted the same way, one for the chat and one for the step that is waiting, so that tapping the notification opens the right chat. A notification never includes the answer.</p>
+    <p>If you answer "Yes, once" or "No" from a notification, your answer goes from your phone to your computer, not through the relay. To stop the phone from showing the title, turn off "Show what it is about" in the app's Settings.</p>
+    <p>Turning off Notifications in the app's Settings removes the token from the relay.</p>
+  </div>
+</section>
+
+<section class="band" id="permissions">
+  <div class="wrap">
+    <p class="kicker">Permissions</p>
+    <h2>What the app asks to use.</h2>
+    <p class="sub">Each permission is requested the first time you use the feature that needs it.</p>
+    <div class="cards two-col">
+      <article><h3>Camera and photos</h3><p>The camera scans the pairing code on your computer. The camera and photo library are also used when you choose to attach a photo to a request.</p></article>
+      <article><h3>Microphone and speech recognition</h3><p>These are used for dictation when you tap the microphone. Where your iPhone supports it, speech is turned into text on the device.</p></article>
+      <article><h3>Local network</h3><p>Local network access lets the app reach TritonAI Harness on your computer.</p></article>
+      <article><h3>Demo</h3><p>The built-in demo uses sample answers stored in the app. It does not connect to a computer or use your calendar, mail, or files.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band closing" id="contact">
+  <div class="wrap">
+    <h2>Questions about privacy and data use.</h2>
+    <p class="sub">Use of TritonAI Harness, including from the phone app, follows the UC protection levels described in the <a href="https://tritonai.ucsd.edu/developer-apis/harness-privacy.html">TritonAI Harness Privacy Statement</a>. For questions, contact the service team.</p>
+    <div class="cta">
+      <a class="btn solid light" href="mailto:tritonai@ucsd.edu">Email tritonai@ucsd.edu</a>
+      <a class="btn ghost" href="support.html">Setup and support</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Brett Pollak</span>
+    <nav aria-label="Footer">
+      <a href="./">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://tritonai.ucsd.edu/">TritonAI</a>
+    </nav>
+  </div>
+  <p class="wrap legal">Apple, iPhone and App Store are trademarks of Apple Inc. Other product names are trademarks of their owners.</p>
+</footer>
+
+</body>
+</html>

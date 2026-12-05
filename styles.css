@@ -368,3 +368,33 @@ footer a { color: #fff; }
 .parts button span { display: block; color: var(--muted); font-size: .95rem; margin-top: 2px; }
 .parts button:hover, .parts button:focus-visible { border-color: var(--blue); }
 .parts button[aria-current="true"] { border-left-color: var(--blue); box-shadow: 0 6px 18px rgba(16, 24, 40, .08); }
+
+/* Setup and support page, privacy page */
+.hero.page { padding: 60px 0 56px; }
+.hero.page h1 { max-width: 15em; font-size: clamp(2rem, 4vw, 3rem); }
+.hero.page .lede { max-width: 38em; }
+.hero.page .fine { max-width: 44em; }
+.page-grid { display: grid; grid-template-columns: 1.5fr .8fr; gap: 48px; align-items: center; }
+.note { background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .3); border-radius: var(--radius); padding: 22px 24px; color: #e6f0f8; }
+.note strong { display: block; color: #fff; margin-bottom: 6px; }
+.note p { margin: 0; font-size: .96rem; }
+.nav nav a[aria-current="page"] { color: var(--ink); background: var(--alt); font-weight: 600; }
+.steps.four { grid-template-columns: repeat(4, 1fr); }
+.steps li:nth-child(4) > span { background: var(--indigo); }
+.steps li:nth-child(4) { border-top-color: var(--indigo); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cards.two-col { grid-template-columns: repeat(2, 1fr); }
+.cards article { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+.cards h3 { color: #0c3c6e; margin-bottom: 8px; }
+.cards p, .cards li { color: var(--muted); font-size: .97rem; }
+.cards p:last-child { margin-bottom: 0; }
+.cards ol, .cards ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.prose p { max-width: 44em; }
+.closing a { color: #fff; }
+.closing .btn.solid.light { background: #fff; color: #0a2443; }
+.closing .btn.solid.light:hover { background: #e6f0f8; }
+@media (max-width: 900px) {
+  .page-grid, .cards, .cards.two-col, .steps.four { grid-template-columns: 1fr; }
+  .page-grid { gap: 28px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) { .steps.four { grid-template-columns: repeat(2, 1fr); } }
