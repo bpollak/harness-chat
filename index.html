@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TritonAI Harness Chat: use TritonAI Harness from your iPhone</title>
-<meta name="description" content="An iPhone app for UC San Diego staff. Send requests from your phone to TritonAI Harness on your Mac or PC, which carries them out using your calendar, mail and files.">
+<title>TritonAI Harness Chat: one assistant on your computer and your iPhone</title>
+<meta name="description" content="An iPhone app for UC San Diego staff. Continue the chats from TritonAI Harness on your Mac or PC, or send new requests from your phone. Your computer does the work, using your calendar, mail and files.">
 <meta name="apple-itunes-app" content="app-id=6837802331">
 <meta property="og:title" content="TritonAI Harness Chat">
-<meta property="og:description" content="Send requests from your iPhone to TritonAI Harness on your own computer.">
+<meta property="og:description" content="One assistant on your computer and your iPhone. Start a chat at your desk and keep going on your phone.">
 <meta property="og:image" content="assets/icon-512.png">
 <meta name="theme-color" content="#0b2a4a">
 <link rel="icon" href="assets/favicon.png">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,8 +40,8 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">For UC San Diego staff · iPhone · Early beta</p>
-      <h1>Use TritonAI Harness from your iPhone.</h1>
-      <p class="lede">TritonAI Harness Chat connects your iPhone to TritonAI Harness on your Mac or PC. You send a request from the phone. The Harness carries it out on your computer, using the calendar, mail, files, plugins and skills you have set up there, and the result appears in the app. After each answer it suggests follow-ups you can send with one tap.</p>
+      <h1>One assistant on your computer and your iPhone.</h1>
+      <p class="lede">TritonAI Harness Chat is the phone side of the TritonAI Harness on your Mac or PC. Start a chat at your desk and keep going on your phone, or ask from your phone and pick it up at your desk. The Harness does the work on your computer, using the calendar, mail, files, plugins and skills you have set up there, and the answer appears in the app.</p>
       <div class="cta">
         <a class="badge" href="https://apps.apple.com/app/id6837802331"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
         <a class="btn ghost" href="https://tritonai.ucsd.edu/developer-apis/harness-phone-app.html">Setup and support</a>
@@ -57,8 +57,8 @@
       </div>
       <div class="device" role="img" aria-label="Screen recording of the app on an iPhone. A question about tomorrow's calendar is typed. The assistant checks the calendar and email and lists four meetings, noting that the budget review was moved in an email. One tap on Prepare me for the budget review reads a budget spreadsheet in OneDrive and checks Kuali Build, then shows spending against budget and two open items. One more tap produces a draft email with buttons to copy it or open it in Mail. Nothing is sent.">
         <div class="device-screen">
-          <video id="heroVideo" muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg?v=6" width="600" height="1304">
-            <source src="assets/hero.mp4?v=6" type="video/mp4">
+          <video id="heroVideo" muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg?v=7" width="600" height="1304">
+            <source src="assets/hero.mp4?v=7" type="video/mp4">
           </video>
         </div>
       </div>
@@ -69,8 +69,8 @@
 <section class="band tint-blue" id="how">
   <div class="wrap">
     <p class="kicker">Works with TritonAI Harness</p>
-    <h2>The app sends requests to TritonAI Harness on your computer.</h2>
-    <p class="sub">TritonAI Harness runs on your Mac or PC with your signed-in accounts, plugins and skills. The app is a second way to use it. A request typed on the phone is sent to your computer, the Harness carries it out there, and the answer is sent back to the phone.</p>
+    <h2>The app and TritonAI Harness on your computer are one assistant.</h2>
+    <p class="sub">TritonAI Harness runs on your Mac or PC with your signed-in accounts, plugins and skills. The app is a second screen for it, with the same chats. A request typed on the phone is sent to your computer, the Harness carries it out there, and the answer is sent back to the phone.</p>
     <div class="diagram">
       <svg viewBox="0 0 960 380" role="img" aria-label="Your phone sends a request to TritonAI Harness on your computer, which works with your calendar, mail, files and other connected tools, then sends the answer back to your phone.">
         <defs>
@@ -113,7 +113,7 @@
     <div class="three">
       <div><h3>The same plugins and skills</h3><p>The app uses the plugins and skills already installed in the Harness on your computer. Nothing is configured separately on the phone.</p></div>
       <div><h3>Simple by design</h3><p>Ask in a chat, and start a new one when the subject changes. One menu holds your chats and everything else. There is no project or model to choose.</p></div>
-      <div><h3>Shared between phone and computer</h3><p>Requests sent from the phone also appear in the Harness on your computer. Files the Harness saves on the computer can be opened on the phone.</p></div>
+      <div><h3>One list of chats</h3><p>Chats you used on your computer in the last 14 days are in the app, with the project name under each. Open one and keep going. Chats you start on the phone are on your computer too.</p></div>
     </div>
   </div>
 </section>
@@ -172,6 +172,7 @@
       <ul class="ticks">
         <li><strong>Email and messages are drafts.</strong> The assistant writes them into the chat for you to review and send yourself.</li>
         <li><strong>Actions require approval.</strong> Sending a message, changing a calendar event and opening a web page each show an approval card. A setting extends this to every step.</li>
+        <li><strong>You can answer from a notification.</strong> When a step is waiting for your OK, the notification has "Yes, once" and "No". Tapping the notification opens that chat.</li>
         <li><strong>Requests can be stopped.</strong> The stop button ends the current request immediately.</li>
         <li><strong>Each answer has a record.</strong> The steps taken are listed under every answer.</li>
       </ul>
@@ -215,20 +216,21 @@
     <div>
       <p class="kicker">In use</p>
       <h2>One request can use several plugins.</h2>
-      <p class="sub">This recording shows three requests and the menu. Select a part to jump to it.</p>
+      <p class="sub">This recording shows three requests, a chat from the computer and the menu. Select a part to jump to it.</p>
       <ol class="parts" id="featureParts">
         <li><button type="button" data-at="0"><strong>A meeting brief</strong><span>Checks the Outlook calendar, searches email and checks UC San Diego Jira, then writes an agenda with open questions. "See what it did" lists each step.</span></button></li>
-        <li><button type="button" data-at="20.5"><strong>A survey summary</strong><span>Finds a Google Sheet in Drive, reads the responses and reports the counts and the main themes.</span></button></li>
-        <li><button type="button" data-at="33.8"><strong>A campus answer</strong><span>Asks for approval before it opens blink.ucsd.edu, then answers with a link to the source.</span></button></li>
-        <li><button type="button" data-at="49.7"><strong>The menu</strong><span>Lists two weeks of earlier chats and reopens one about the budget. Scheduled shows the routines that are on. Ideas suggests a routine for a request made three times. The Library holds every answer.</span></button></li>
+        <li><button type="button" data-at="21.9"><strong>A survey summary</strong><span>Finds a Google Sheet in Drive, reads the responses and reports the counts and the main themes.</span></button></li>
+        <li><button type="button" data-at="37.1"><strong>A campus answer</strong><span>Asks for approval before it opens blink.ucsd.edu, then answers with a link to the source.</span></button></li>
+        <li><button type="button" data-at="55.3"><strong>A chat from the computer</strong><span>The menu lists chats from the computer beside the phone's own, with the project name under each. One about cash receipts is opened, and a follow-up question is answered in the same chat.</span></button></li>
+        <li><button type="button" data-at="73.7"><strong>The menu</strong><span>Scheduled shows the routines that are on. Ideas suggests requests from what is connected on the computer and from your own chats. Answers holds everything the assistant wrote.</span></button></li>
       </ol>
       <p class="fine dark">Your own results depend on the plugins signed in on your computer.</p>
     </div>
     <div class="device-stage">
-      <div class="device" role="img" aria-label="Screen recording of the app on an iPhone, 79 seconds. A request for a staff meeting brief is answered with an agenda, an open question and two Jira issues, and the list of steps shows the calendar, email and Jira were checked. In a new chat, a staff survey sheet is summarized with counts. In another new chat, the assistant asks for approval to open blink.ucsd.edu and then answers a travel reimbursement question. The menu then lists about fifteen earlier chats and reopens one that compares spending to the budget. The Scheduled screen shows two routines on and a third is turned on. The Ideas screen suggests making a repeated request a routine. The Library lists saved answers and one is opened.">
+      <div class="device" role="img" aria-label="Screen recording of the app on an iPhone, 99 seconds. A request for a staff meeting brief is answered with an agenda, an open question and two Jira issues, and the list of steps shows the calendar, email and Jira were checked. In a new chat, a staff survey sheet is summarized with counts. In another new chat, the assistant asks for approval to open blink.ucsd.edu and then answers a travel reimbursement question. The menu then lists the chats, two of them from a project on the computer. One of those, about cash receipts, is opened and a follow-up question asked from the phone is answered in it. The Scheduled screen shows two routines on. The Ideas screen suggests requests about email and the calendar, and a routine for a repeated request. Answers lists what the assistant wrote and one is opened.">
         <div class="device-screen">
-          <video id="featureVideo" muted loop playsinline preload="none" poster="assets/features-poster.jpg?v=1" width="600" height="1304">
-            <source src="assets/features.mp4?v=1" type="video/mp4">
+          <video id="featureVideo" muted loop playsinline preload="none" poster="assets/features-poster.jpg?v=2" width="600" height="1304">
+            <source src="assets/features.mp4?v=2" type="video/mp4">
           </video>
         </div>
       </div>
@@ -242,11 +244,12 @@
     <h2>One menu holds everything.</h2>
   </div>
   <div class="shots" tabindex="0" aria-label="Screenshots of the app. Scroll sideways for more.">
-    <figure><img src="assets/shot-chat.jpg?v=5" width="540" height="1174" loading="lazy" alt="The chat, answering what is on the calendar tomorrow, with two suggested replies"><figcaption><strong>Chat</strong>Requests and answers</figcaption></figure>
-    <figure><img src="assets/shot-menu.jpg?v=1" width="540" height="1174" loading="lazy" alt="The menu, open over the chat: Ideas, Scheduled, Library, the list of chats, and at the bottom Settings, search and New chat"><figcaption><strong>Menu</strong>Your chats, search and the rest</figcaption></figure>
-    <figure><img src="assets/shot-ideas.jpg?v=3" width="540" height="1174" loading="lazy" alt="The Ideas screen, with suggestions from your own chats above requests suggested by the Harness"><figcaption><strong>Ideas</strong>From the Harness and your own chats</figcaption></figure>
-    <figure><img src="assets/shot-scheduled.jpg?v=3" width="540" height="1174" loading="lazy" alt="The Scheduled screen with a weekday request and routines ready to turn on"><figcaption><strong>Scheduled</strong>Requests that run at set times</figcaption></figure>
-    <figure><img src="assets/shot-library.jpg?v=3" width="540" height="1174" loading="lazy" alt="The Library screen listing past answers"><figcaption><strong>Library</strong>Past answers, searchable</figcaption></figure>
+    <figure><img src="assets/shot-chat.jpg?v=6" width="540" height="1174" loading="lazy" alt="The chat, answering what is on the calendar tomorrow, with two suggested replies"><figcaption><strong>Chat</strong>Requests and answers</figcaption></figure>
+    <figure><img src="assets/shot-menu.jpg?v=2" width="540" height="1174" loading="lazy" alt="The menu, open over the chat: Ideas, Scheduled, Answers, then the list of chats. Two chats from the computer show their project's name under the title. At the bottom are Settings, search and New chat"><figcaption><strong>Menu</strong>Chats from your phone and your computer</figcaption></figure>
+    <figure><img src="assets/shot-desk-chat.jpg?v=1" width="540" height="1174" loading="lazy" alt="A chat that was started on the computer, open on the phone with its project's name under the assistant. A follow-up question asked from the phone is answered in the same chat"><figcaption><strong>Computer chats</strong>Open one and keep going</figcaption></figure>
+    <figure><img src="assets/shot-ideas.jpg?v=4" width="540" height="1174" loading="lazy" alt="The Ideas screen, with requests about email and the calendar above suggestions from your own chats"><figcaption><strong>Ideas</strong>From your computer and your own chats</figcaption></figure>
+    <figure><img src="assets/shot-scheduled.jpg?v=4" width="540" height="1174" loading="lazy" alt="The Scheduled screen with a weekday request and routines ready to turn on"><figcaption><strong>Scheduled</strong>Requests that run at set times</figcaption></figure>
+    <figure><img src="assets/shot-answers.jpg?v=1" width="540" height="1174" loading="lazy" alt="The Answers screen listing what the assistant wrote"><figcaption><strong>Answers</strong>Everything it wrote, searchable</figcaption></figure>
   </div>
   <div class="wrap">
     <div class="three two-up">
@@ -254,6 +257,8 @@
       <div><h3>Share from other apps</h3><p>In Safari, Files or Photos, tap Share and choose Harness to send a page, document or picture to the assistant with your request.</p></div>
       <div><h3>Ready-made routines</h3><p>The Scheduled screen includes routines such as a morning brief and an end of day wrap-up. Turn one on and it runs on weekdays.</p></div>
       <div><h3>Drafts you can use</h3><p>A drafted email appears as a card. Copy it, or open it in your mail app to review and send yourself.</p></div>
+      <div><h3>Notifications that open the chat</h3><p>A notification opens the chat it is about. When the assistant is waiting for your OK, you can answer from the notification.</p></div>
+      <div><h3>Put a chat away</h3><p>Press and hold a chat you started on the phone and choose Archive. It leaves the list.</p></div>
     </div>
   </div>
 </section>
@@ -276,7 +281,7 @@
     <div>
       <p class="kicker">Privacy</p>
       <h2>Your requests go only to your own computer.</h2>
-      <p class="sub">Text you type or dictate and files you attach are sent from the phone to TritonAI Harness on your computer, and to no other destination. If you allow notifications, the app also sends a push token to a relay so a notification can reach your phone. A notification can show a short title for the request. The title is encrypted on your computer so that only your phone can read it, and the answer is never included. The app has no accounts, analytics, advertising or tracking.</p>
+      <p class="sub">Text you type or dictate and files you attach are sent from the phone to TritonAI Harness on your computer, and to no other destination. For a chat from your computer the phone keeps only its title and project name. What is in it is loaded from your computer while you have it open. If you allow notifications, the app also sends a push token to a relay so a notification can reach your phone. A notification can show a short title for the request. The title is encrypted on your computer so that only your phone can read it, and the answer is never included. The app has no accounts, analytics, advertising or tracking.</p>
       <p><a class="btn solid" href="https://tritonai.ucsd.edu/developer-apis/harness-phone-app-privacy.html">Read the privacy statement</a></p>
     </div>
     <ul class="pills">
@@ -290,11 +295,13 @@
     <p class="kicker">FAQ</p>
     <h2>Frequently asked questions.</h2>
     <details><summary>How does it relate to TritonAI Harness?</summary><p>The app is a phone client for TritonAI Harness. The Harness runs on your Mac or PC and carries out requests with your accounts, plugins and skills. The app lets you send requests, approve steps and read results when you are away from that computer.</p></details>
+    <details><summary>Can I continue a chat I started on my computer?</summary><p>Yes. Chats you used on your computer in the last 14 days are in the app's menu, with the project name under each. Open one and send your next message. Chats you start on the phone also appear in TritonAI Harness on your computer.</p></details>
     <details><summary>Which version of TritonAI Harness do I need?</summary><p>Version 0.4.2 or later, which is the current stable release. Earlier versions cannot connect to the app. To check, open TritonAI Harness on your computer and look at the version in its settings.</p></details>
     <details><summary>Is the app finished?</summary><p>No. It is in early beta testing. It is being tried by a small group of UC San Diego staff, and parts of it will change. If something does not work, email <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</p></details>
     <details><summary>Who is it for?</summary><p>UC San Diego staff who use TritonAI Harness on a Mac or PC. The app is a companion to the Harness and needs it to do real work.</p></details>
     <details><summary>Does my computer have to be on?</summary><p>Yes. Requests are carried out on your computer, so it must be awake with TritonAI Harness open. If the computer cannot be reached, the app keeps your message and sends it when the connection returns.</p></details>
     <details><summary>Do I have to be on the same Wi-Fi?</summary><p>By default, yes. With Tailscale installed on both the phone and the computer, the app also connects from other networks.</p></details>
+    <details><summary>How long does the connection last?</summary><p>The connection between your phone and your computer ends on a set date. The app's Settings shows it as "Connected until" with the date. To renew it, create a new link in TritonAI Harness on your computer and choose Reconnect in the app's Settings.</p></details>
     <details><summary>Can it send email or change my calendar on its own?</summary><p>No. It writes drafts and shows an approval card before sending or changing anything. Which accounts it can use depends on the plugins turned on in TritonAI Harness on your computer.</p></details>
     <details><summary>Can I try it without a computer?</summary><p>Yes. Choose "Try a demo first" on the opening screen. The demo runs on the phone and does not use any of your information.</p></details>
     <details><summary>Where do I get the app?</summary><p>It is a free download from the <a href="https://apps.apple.com/app/id6837802331">App Store</a>. It requires iOS 18 or later.</p></details>
@@ -331,6 +338,6 @@
   <p class="wrap legal">Apple, iPhone and App Store are trademarks of Apple Inc. Other product names are trademarks of their owners.</p>
 </footer>
 
-<script src="site.js?v=10"></script>
+<script src="site.js?v=11"></script>
 </body>
 </html>
