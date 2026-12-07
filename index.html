@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -49,7 +49,7 @@
         <a class="badge" href="https://apps.apple.com/app/id6837802331"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
         <a class="btn ghost" href="support.html">Setup and support</a>
       </div>
-      <p class="fine">Free. Requires iOS 18 or later and TritonAI Harness 0.4.2 or later on your Mac or PC.</p>
+      <p class="fine">Free. Requires iOS 18 or later and TritonAI Harness 0.4.2 or later on your Mac or PC. <a href="#releases">What is new in version 1.5</a></p>
       <p class="fine">The app is in early beta testing. Some things may not work as described here. Send what you find to <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</p>
     </div>
 
@@ -160,8 +160,43 @@
     <div class="states">
       <figure><div class="mascot" data-clip="ready"></div><figcaption>Ready</figcaption></figure>
       <figure><div class="mascot" data-clip="working"></div><figcaption>Looking things up</figcaption></figure>
-      <figure><div class="mascot" data-clip="making"></div><figcaption>Writing</figcaption></figure>
+      <figure><div class="mascot" data-clip="writing"></div><figcaption>Writing</figcaption></figure>
       <figure><div class="mascot" data-clip="celebrate"></div><figcaption>Done</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="moments">
+  <div class="wrap">
+    <p class="kicker">The character</p>
+    <h2>He shows what your assistant is doing.</h2>
+    <p class="sub">The character at the top of each chat changes with what is happening on your computer. Here are all sixteen of his moments in the app, one after another. Choose a name to see that one.</p>
+    <div class="moment-stage">
+      <div class="moment-show">
+        <div class="mascot moment-mascot" id="momentMascot" data-loop aria-hidden="true"></div>
+        <p class="moment-name" id="momentName">Hello</p>
+        <p class="moment-when" id="momentWhen">When you open a new chat</p>
+        <button type="button" class="moment-pause" id="momentPause" aria-pressed="false">Pause</button>
+      </div>
+      <div class="moment-list" id="momentList" role="group" aria-label="Choose a moment">
+        <button type="button" data-clip="wave" data-when="When you open a new chat" aria-pressed="false">Hello</button>
+        <button type="button" data-clip="idle" data-when="An empty chat" aria-pressed="false">Resting</button>
+        <button type="button" data-clip="ready" data-when="Waiting for your next request" aria-pressed="false">Ready</button>
+        <button type="button" data-clip="listening" data-when="While you type" aria-pressed="false">Listening</button>
+        <button type="button" data-clip="thinking" data-when="Planning or starting a step" aria-pressed="false">Thinking</button>
+        <button type="button" data-clip="searching" data-when="Searching or opening a page" aria-pressed="false">Searching</button>
+        <button type="button" data-clip="reading" data-when="Reading or checking something" aria-pressed="false">Reading</button>
+        <button type="button" data-clip="working" data-when="Other work on your computer" aria-pressed="false">Working</button>
+        <button type="button" data-clip="writing" data-when="Writing or editing" aria-pressed="false">Writing</button>
+        <button type="button" data-clip="asking" data-when="Waiting for your OK" aria-pressed="false">Asking</button>
+        <button type="button" data-clip="celebrate" data-when="A request just finished" aria-pressed="false">Done</button>
+        <button type="button" data-clip="cheer" data-when="Another way he says done" aria-pressed="false">Cheer</button>
+        <button type="button" data-clip="oops" data-when="A request did not finish" aria-pressed="false">Oops</button>
+        <button type="button" data-clip="lost" data-when="The phone cannot reach your computer" aria-pressed="false">Lost</button>
+        <button type="button" data-clip="crown" data-when="Now and then, when all is quiet" aria-pressed="false">Crown</button>
+        <button type="button" data-clip="snooze" data-when="Left alone for a while" aria-pressed="false">Snooze</button>
+      </div>
+      <p class="visually-hidden" id="momentSaid" aria-live="polite"></p>
     </div>
   </div>
 </section>
@@ -315,6 +350,73 @@
   </div>
 </section>
 
+<section class="band tint-blue" id="releases">
+  <div class="wrap narrow">
+    <p class="kicker">Release notes</p>
+    <h2>What is new in each version.</h2>
+    <p class="sub">Updates come through the App Store. The newest version is first.</p>
+    <div class="releases">
+      <article class="release">
+        <div class="release-head"><h3>Version 1.5</h3><time datetime="2026-12">December 2026</time><span class="tag">Latest</span></div>
+        <ul>
+          <li>Settings shows how much you have used this month: what TritonAI has spent on your access key against your budget, and how many tokens the assistants on your computer used. The numbers come from your own computer and show at once when you open Settings.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.4</h3><time datetime="2026-12">December 2026</time></div>
+        <ul>
+          <li>Your phone and your computer now share your chats. Chats you used on your computer in the last 14 days are in the phone's chat list, with the project name under each. Open one and keep going. Chats you start on the phone are on your computer too.</li>
+          <li>Notifications open the chat they are about. When the assistant is waiting for your OK, you can answer "Yes, once" or "No" from the notification.</li>
+          <li>Put a chat away: press and hold it in the menu and choose Archive.</li>
+          <li>Library is now called Answers.</li>
+          <li>Ideas are based on your own chats and on what is connected on your computer.</li>
+          <li>Settings shows the date your connection to the computer ends.</li>
+          <li>The home screen always opens at the top.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.3.2</h3><time datetime="2026-11">November 2026</time></div>
+        <ul>
+          <li>The app no longer freezes when you tap Send while dictating.</li>
+          <li>Long requests stay readable in the chat box. It shows whole lines and keeps your newest words in view.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.3.1</h3><time datetime="2026-11">November 2026</time></div>
+        <ul>
+          <li>You can now paste a copied image into the chat box. Long-press the box and tap Paste.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.3</h3><time datetime="2026-11">November 2026</time></div>
+        <ul>
+          <li>A simpler layout. One chat on the screen at a time, and one menu button that opens everything else: your chats, New chat, search, Ideas, Scheduled, Library and Settings.</li>
+          <li>King Triton now shows what your assistant is doing. He works at his computer while it searches, reads, writes or thinks, raises a hand when it needs your OK, and cheers when it is done.</li>
+          <li>Ideas now include suggestions from your own chats: something to try again, something you ask often enough to schedule, and recent chats to pick up.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.2</h3><time datetime="2026-11">November 2026</time></div>
+        <ul>
+          <li>Notifications now say what a request was about, for example "Finished: Agenda for Monday's staff meeting". The title is encrypted on your computer so only your iPhone can read it. A switch in Settings turns this off.</li>
+          <li>A New topic button above the message box starts a fresh topic in one tap. Each topic in the chat now starts with its title and ends with a Continue this topic button.</li>
+          <li>If connecting to your computer fails, the screen now shows a line of details you can send to the TritonAI team.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.1.1</h3><time datetime="2026-11">November 2026</time></div>
+        <ul>
+          <li>New App Store pictures that show what the app does, and an updated description. The app itself works the same as version 1.1.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <div class="release-head"><h3>Version 1.1</h3><time datetime="2026-11">November 2026</time></div>
+        <p>The first version on the App Store.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="band closing" id="get">
   <div class="wrap closing-in">
     <div class="mascot closing-mascot" data-clip="celebrate" aria-hidden="true"></div>
@@ -335,6 +437,7 @@
   <div class="wrap foot">
     <span>© 2026 Brett Pollak</span>
     <nav aria-label="Footer">
+      <a href="#releases">Release notes</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="https://tritonai.ucsd.edu/">TritonAI</a>
@@ -343,6 +446,6 @@
   <p class="wrap legal">Apple, iPhone and App Store are trademarks of Apple Inc. Other product names are trademarks of their owners.</p>
 </footer>
 
-<script src="site.js?v=11"></script>
+<script src="site.js?v=13"></script>
 </body>
 </html>

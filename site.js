@@ -11,22 +11,23 @@
     el.dataset.clip = clip;
     el.textContent = '';
     var still = document.createElement('img');
-    still.src = 'assets/' + clip + '.png?v=2';
+    still.src = 'assets/' + clip + '.png?v=3';
     still.alt = '';
     el.appendChild(still);
     if (calm) return;
     var video = document.createElement('video');
-    video.muted = true; video.loop = clip !== 'celebrate'; video.playsInline = true;
+    video.muted = true; video.loop = clip !== 'celebrate' || el.hasAttribute('data-loop'); video.playsInline = true;
     video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.setAttribute('aria-hidden', 'true');
     video.addEventListener('playing', function () { still.style.visibility = 'hidden'; }, { once: true });
     video.addEventListener('error', function () { still.style.visibility = ''; video.remove(); });
-    video.src = 'assets/' + clip + '.' + ext + '?v=2';
+    video.src = 'assets/' + clip + '.' + ext + '?v=3';
     el.appendChild(video);
     function playVisible() {
       if (!video.ended) video.play().catch(function () {});
     }
+    if (el._clipObserver) el._clipObserver.disconnect();
     if ('IntersectionObserver' in window) {
-      var observer = new IntersectionObserver(function (entries) {
+      var observer = el._clipObserver = new IntersectionObserver(function (entries) {
         if (entries[0].isIntersecting) playVisible();
         else video.pause();
       });
@@ -35,6 +36,44 @@
     } else { playVisible(); }
   }
   document.querySelectorAll('.mascot[data-clip]').forEach(function (el) { show(el, el.dataset.clip); });
+
+  // All of the character's moments in one spot. It moves to the next one every few seconds while it is on screen,
+  // unless paused, chosen by hand, or the reader prefers less motion.
+  (function () {
+    var stage = document.getElementById('momentMascot');
+    if (!stage) return;
+    var name = document.getElementById('momentName'), when = document.getElementById('momentWhen');
+    var said = document.getElementById('momentSaid'), pause = document.getElementById('momentPause');
+    var buttons = Array.prototype.slice.call(document.querySelectorAll('#momentList button'));
+    var index = 0, paused = calm, onScreen = false, timer = null;
+    function pick(i, byHand) {
+      index = (i + buttons.length) % buttons.length;
+      var b = buttons[index];
+      buttons.forEach(function (other) { other.setAttribute('aria-pressed', other === b ? 'true' : 'false'); });
+      show(stage, b.dataset.clip);
+      name.textContent = b.textContent;
+      when.textContent = b.dataset.when;
+      if (byHand) said.textContent = b.textContent + '. ' + b.dataset.when + '.';
+    }
+    function schedule() {
+      clearTimeout(timer);
+      if (!paused && onScreen && !document.hidden) timer = setTimeout(function () { pick(index + 1); schedule(); }, 4000);
+    }
+    function setPaused(value) {
+      paused = value;
+      pause.textContent = paused ? 'Play' : 'Pause';
+      pause.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      schedule();
+    }
+    buttons.forEach(function (b, i) { b.addEventListener('click', function () { pick(i, true); setPaused(true); }); });
+    pause.addEventListener('click', function () { if (paused) pick(index + 1); setPaused(!paused); });
+    document.addEventListener('visibilitychange', schedule);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { onScreen = entries[0].isIntersecting; schedule(); }).observe(stage);
+    } else { onScreen = true; }
+    pick(0);
+    setPaused(paused);
+  })();
 
   // The phone in the hero plays a screen recording of the app. It plays only while it is on screen.
   var heroVideo = document.getElementById('heroVideo');
