@@ -154,7 +154,8 @@ a.store:hover, a.store:focus-visible { opacity: .88; }
 .plain { list-style: none; margin: 0; padding: 0; }
 .plain li { padding: 11px 0; border-top: 1px solid var(--line); color: var(--muted); }
 .plain li strong { color: var(--ink); font-weight: 600; }
-.states { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.states { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.states .mascot { max-width: 100%; }
 .states figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 10px 12px; text-align: center; }
 .states figcaption { font-size: .88rem; font-weight: 600; color: var(--muted); margin-top: 4px; }
 
@@ -416,6 +417,11 @@ footer a { color: #fff; }
 @media (max-width: 760px) { .moment-stage { grid-template-columns: 1fr; } .moment-show { max-width: 360px; width: 100%; margin: 0 auto; } .moment-list { justify-content: center; } }
 
 /* Release notes */
+/* Let links to release notes and help land below the sticky navigation. */
+#version-1-6 { scroll-margin-top: 7rem; }
+@media (max-width: 900px) {
+  #releases, #using-1-6 { scroll-margin-top: 3rem; }
+}
 .releases { display: grid; gap: 14px; margin-top: 28px; }
 .release { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
 .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }

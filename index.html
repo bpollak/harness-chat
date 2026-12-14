@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -49,7 +49,7 @@
         <a class="badge" href="https://apps.apple.com/app/id6837802331"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
         <a class="btn ghost" href="support.html">Setup and support</a>
       </div>
-      <p class="fine">Free. Requires iOS 18 or later and TritonAI Harness 0.4.2 or later on your Mac or PC. <a href="#releases">What is new in version 1.5</a></p>
+      <p class="fine">Free. Requires iOS 18 or later and TritonAI Harness 0.4.2 or later on your Mac or PC. <a href="#releases">See release notes</a></p>
       <p class="fine">The app is in early beta testing. Some things may not work as described here. Send what you find to <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</p>
     </div>
 
@@ -320,7 +320,7 @@
     <div>
       <p class="kicker">Privacy</p>
       <h2>Your requests go only to your own computer.</h2>
-      <p class="sub">Text you type or dictate and files you attach are sent from the phone to TritonAI Harness on your computer, and to no other destination. For a chat from your computer the phone keeps only its title and project name. What is in it is loaded from your computer while you have it open. If you allow notifications, the app also sends a push token to a relay so a notification can reach your phone. A notification can show a short title for the request. The title is encrypted on your computer so that only your phone can read it, and the answer is never included. The app has no accounts, analytics, advertising or tracking.</p>
+      <p class="sub">Text you type or dictate and files you attach are sent from the phone to TritonAI Harness on your computer, and to no other destination. The phone saves list details for computer chats and loads the conversation when you open one. Unsent requests stay on the phone for the computer they belong to. If you allow notifications, the app also sends a push token to a relay so a notification can reach your phone. A notification can show a short title for the request. The title is encrypted on your computer so that only your phone can read it, and the answer is never included. The app has no accounts, analytics, advertising or tracking.</p>
       <p><a class="btn solid" href="privacy.html">Read the privacy statement</a></p>
     </div>
     <ul class="pills">
@@ -356,8 +356,19 @@
     <h2>What is new in each version.</h2>
     <p class="sub">Updates come through the App Store. The newest version is first.</p>
     <div class="releases">
+      <article class="release" id="version-1-6">
+        <div class="release-head"><h3>Version 1.6</h3><span class="tag">Submitted for review</span></div>
+        <ul>
+          <li>Search for a project or a phrase from an answer already loaded on the phone. Filter chats by Phone, Computer or Needs attention.</li>
+          <li>Tap an attachment to check a photo, PDF or text file before sending. Remove one file and keep the rest of your draft.</li>
+          <li>Open Scheduled to see the next run. Tap Last run for recent results and help with failures. History covers up to ten runs per request that this phone has seen.</li>
+          <li>Long chats open faster. If the connection opens but the chat list fails to load, the app tries again automatically.</li>
+          <li>Drafts stay with their chats. Retrying a request keeps its attachments, and queued requests wait for the right computer. Editing a schedule keeps the days you chose.</li>
+        </ul>
+        <p><a href="support.html#using-1-6">How to use the new features</a></p>
+      </article>
       <article class="release">
-        <div class="release-head"><h3>Version 1.5</h3><time datetime="2026-12">December 2026</time><span class="tag">Latest</span></div>
+        <div class="release-head"><h3>Version 1.5</h3><time datetime="2026-12">December 2026</time><span class="tag">Latest on App Store</span></div>
         <ul>
           <li>Settings shows how much you have used this month: what TritonAI has spent on your access key against your budget, and how many tokens the assistants on your computer used. The numbers come from your own computer and show at once when you open Settings.</li>
         </ul>
