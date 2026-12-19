@@ -11,7 +11,7 @@
     el.dataset.clip = clip;
     el.textContent = '';
     var still = document.createElement('img');
-    still.src = 'assets/' + clip + '.png?v=3';
+    still.src = 'assets/' + clip + '.png?v=4';
     still.alt = '';
     el.appendChild(still);
     if (calm) return;
@@ -20,7 +20,7 @@
     video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.setAttribute('aria-hidden', 'true');
     video.addEventListener('playing', function () { still.style.visibility = 'hidden'; }, { once: true });
     video.addEventListener('error', function () { still.style.visibility = ''; video.remove(); });
-    video.src = 'assets/' + clip + '.' + ext + '?v=3';
+    video.src = 'assets/' + clip + '.' + ext + '?v=4';
     el.appendChild(video);
     function playVisible() {
       if (!video.ended) video.play().catch(function () {});
@@ -93,14 +93,14 @@
   var friend = document.getElementById('heroFriend');
   var bubble = document.getElementById('heroBubble');
   if (friend && heroVideo && !calm) {
-    var working = [[3.2, 7.5], [12.8, 19.3], [24.2, 26.7]];           // seconds in the recording when the app is busy
+    var working = [[7.05, 10.45], [15.75, 17.9], [19.95, 22.25]];           // seconds in the recording when the app is busy
     var lines = ['Hi! Ask me anything.', 'Now tap a follow-up.', 'One more tap.', 'Done. Nothing was sent.'];
     var clips = {}, current = null, watching = false;
     ['wave', 'turn', 'watch', 'back', 'idle'].forEach(function (name) {
       var v = document.createElement('video');
       v.muted = true; v.playsInline = true; v.preload = 'auto'; v.loop = name === 'idle' || name === 'watch';
       v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
-      v.style.opacity = 0; v.src = 'assets/' + name + '.' + ext;
+      v.style.opacity = 0; v.src = 'assets/' + (name === 'wave' ? 'greeting' : name) + '.' + ext + '?v=4';
       friend.appendChild(v); clips[name] = v;
     });
     function showClip(name) {

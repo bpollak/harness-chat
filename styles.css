@@ -430,3 +430,16 @@ footer a { color: #fff; }
 .release .tag { font-size: .75rem; font-weight: 600; color: #fff; background: var(--blue); border-radius: 999px; padding: 2px 9px; }
 .release ul { margin: 10px 0 0; padding-left: 1.2em; color: var(--muted); display: grid; gap: 6px; }
 .release p { margin: 10px 0 0; color: var(--muted); }
+
+/* The phone controls and the last message must stay visible at every width. */
+@media (max-width: 1100px) {
+  .device-stage { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .hero-friend { position: static; display: flex; flex-direction: row-reverse; width: min(318px, 78vw); align-items: center; justify-content: center; }
+  .hero-friend .mascot { width: clamp(102px, 30vw, 132px); flex: none; }
+  .hero-bubble { margin: 0; font-size: .88rem; max-width: 155px; }
+}
+@media (min-width: 1101px) {
+  .hero-friend { width: 160px; left: -160px; bottom: -24px; }
+  .hero-friend .mascot { width: 160px; }
+  .hero-bubble { margin-left: auto; max-width: 163px; }
+}
