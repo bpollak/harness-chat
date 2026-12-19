@@ -418,12 +418,20 @@ footer a { color: #fff; }
 
 /* Release notes */
 /* Let links to release notes and help land below the sticky navigation. */
-#version-1-6 { scroll-margin-top: 7rem; }
+.release[id] { scroll-margin-top: 7rem; }
 @media (max-width: 900px) {
-  #releases, #using-1-6 { scroll-margin-top: 3rem; }
+  #releases, #moments, #using-1-6 { scroll-margin-top: 3rem; }
 }
 .releases { display: grid; gap: 14px; margin-top: 28px; }
 .release { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
+.release-intro { display: flex; gap: 10px 16px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; }
+.release-intro img { border-radius: 22%; }
+.release-intro .tag { margin-left: auto; }
+@media (max-width: 480px) {
+  .release-intro { display: grid; grid-template-columns: auto 1fr; row-gap: 4px; }
+  .release-intro img { grid-row: span 2; }
+  .release-intro .tag { margin-left: 0; justify-self: start; }
+}
 .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
 .release h3 { margin: 0; color: #0c3c6e; font-size: 1.1rem; }
 .release time { color: var(--muted); font-size: .9rem; }
